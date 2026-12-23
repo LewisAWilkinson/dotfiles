@@ -14,6 +14,7 @@
         "hyprland/workspaces",
         "tray",
         "custom/librewolf",
+        "custom/notesnook",
         "custom/mpd-waybar-prev",
         "custom/mpd-waybar-status",
         "custom/mpd-waybar-next",
@@ -55,6 +56,12 @@
         "tooltip": true,
         "tooltip-format": "Librewolf",
         "on-click": "sh -c 'librewolf >/dev/null 2>&1 &'"
+    },
+    "custom/notesnook": {
+        "format": "󰠮",
+        "tooltip": true,
+        "tooltip-format": "Notesnook",
+        "on-click": "sh -c 'notesnook >/dev/null 2>&1 &'"
     },
     "custom/mpd-waybar-prev": {
         "format": "|  󰒮  ",

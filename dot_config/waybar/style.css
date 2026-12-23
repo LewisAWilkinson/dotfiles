@@ -47,6 +47,11 @@ window#waybar .modules-right {
     padding: 0 12px;
     font-size: 18px;
 }
+#custom-notesnook {
+    color: #00aaff;
+    padding: 0 12px;
+    font-size: 18px;
+}
 #cpu {
     color: @color5;
 }
@@ -85,4 +90,9 @@ window#waybar .modules-right {
     color: #ffffff;
     background: #00aaff;
     border-radius: 8px;
+}
+#custom-notesnook:hover {
+   color: #ffffff;
+   background: #00aaff;
+   border-radius: 8px;
 }
