@@ -1,0 +1,88 @@
+* {
+    font-family: "0xProto Nerd Font";
+    font-size: 14px;
+}
+window#waybar {
+    background: transparent;
+}
+window#waybar .modules-left,
+window#waybar .modules-center,
+window#waybar .modules-right {
+    background: rgba(255, 0, 255, .8);
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 2px solid rgba(0, 255, 0, .8);
+    color: @foreground;
+}
+#workspaces button {
+    padding: 0 6px;
+    margin: 2px;
+    border-radius: 6px;
+    background: transparent;
+    color: @foreground;
+    border: none;
+}
+#workspaces button.active,
+#workspaces button.focused {
+    background: alpha(@color4, 0.6);
+    color: @background;
+}
+#workspaces button:hover {
+    background: alpha(@color5, 0.35);
+}
+#workspaces,
+#cpu,
+#memory,
+#temperature,
+#pulseaudio,
+#network,
+#custom-mpd,
+#clock,
+#tray {
+    margin: 0 6px;
+    color: @foreground;
+}
+#custom-librewolf {
+    color: #00aaff;
+    padding: 0 12px;
+    font-size: 18px;
+}
+#cpu {
+    color: @color5;
+}
+#memory {
+    color: @color6;
+}
+#temperature {
+    color: @color3;
+}
+#network {
+    color: @color4;
+}
+#pulseaudio {
+    color: @color2;
+}
+#clock {
+    color: @color5;
+}
+#custom-mpd {
+    color: @foreground;
+}
+#tray {
+    padding: 0 4px;
+}
+#workspaces button,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio,
+#bluetooth,
+#clock {
+    transition: all 0.2s ease;
+}
+#custom-librewolf:hover {
+    color: #ffffff;
+    background: #00aaff;
+    border-radius: 8px;
+}
