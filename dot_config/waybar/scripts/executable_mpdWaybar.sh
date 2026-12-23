@@ -14,10 +14,9 @@ next)
   ;;
 status)
   if ! playerctl status >/dev/null 2>&1; then
-    echo '{"text":"No music playing","tooltip":"No active music player"}'
+    echo '{"text":"󰏤 ","tooltip":"No active music player"}'
     exit 0
   fi
-
   STATUS=$(playerctl status)
   TITLE=$(playerctl metadata --format '{{artist}} — {{title}}' 2>/dev/null)
 
@@ -88,7 +87,6 @@ title)
     sleep "$DELAY"
   done
   ;;
-
 *)
   echo "Usage: $0 {prev|toggle|next|status|title}"
   exit 1
